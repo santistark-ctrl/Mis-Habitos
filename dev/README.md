@@ -86,3 +86,8 @@ No cambiar nada que no se pidió: el dueño quiere que la app no se rompa ni cam
 - **Estudio libre en Foco › Estudio:** selector 🍅 Pomodoro / ⏱ Libre. En Libre, un cronómetro cuenta desde 0 sin descansos (Iniciar estudio, Pausar, Continuar). **Terminar y sumar** suma los minutos a la materia elegida (`pomoSeg`), al día en que empezó la sesión (`focoMin` y `foco` +1, con `mutarFusDiaKey`) y al historial como "Sesión libre · materia · N min", que se puede deshacer. Por eso también cuenta en el Plan. ↺ descarta la sesión con doble toque.
 - La sesión en curso se guarda en `estudio-libre`: sobrevive a recargas y no se sincroniza (está en `EXCL` de sync.js). Métodos: `persistLibre`, `libreSeg`, `libreIniciar`, `librePausar`, `libreTerminar`, `libreDescartar`.
 - No se puede iniciar un pomodoro con una sesión libre corriendo, ni al revés.
+
+## Cambios del 28/11/2026
+
+- **Se quitó la pestaña Revisión:** la pantalla, el botón de la barra de abajo y sus métodos (`revSemDias`, `revAgg`, `revCorrel`, `revisionVals`). El estado `revSem` quedó sin uso.
+- **Sueño de otros días:** en "Anotar la noche" se elige el día en que te despertaste. Hay chips para los últimos 7 días (✓ si ya tiene registro), un campo "Otra fecha" para días anteriores y "Volver a hoy". También se puede tocar una barra de "Últimas 7 noches" para elegir ese día. Al elegir un día que ya tiene datos, se cargan sus horas para corregirlas. Se guarda en `fusion.done[día].sueno` con `mutarFusDiaKey`. Métodos: `sueDiaSel`, `elegirDiaSueno`, `etiquetaDiaSueno`; estado `sueDia` (null = hoy).
