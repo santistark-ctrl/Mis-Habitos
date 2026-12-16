@@ -93,3 +93,8 @@ No cambiar nada que no se pidió: el dueño quiere que la app no se rompa ni cam
 - **Sueño de otros días:** en "Anotar la noche" se elige el día en que te despertaste. Hay chips para los últimos 7 días (✓ si ya tiene registro), un campo "Otra fecha" para días anteriores y "Volver a hoy". También se puede tocar una barra de "Últimas 7 noches" para elegir ese día. Al elegir un día que ya tiene datos, se cargan sus horas para corregirlas. Se guarda en `fusion.done[día].sueno` con `mutarFusDiaKey`. Métodos: `sueDiaSel`, `elegirDiaSueno`, `etiquetaDiaSueno`; estado `sueDia` (null = hoy).
 - **Arreglo (mismo día):** la primera versión de este cambio cortó la pantalla de Revisión por la mitad (buscaba `    </sc-if>` sin anclarlo al inicio de línea y se detuvo en uno anidado), y el resto ("Tu semana típica", "Ánimo y hábitos") quedó visible al pie de todas las pestañas. Se rehízo desde la versión anterior. Al borrar bloques del template, buscar el cierre con `'\n    </sc-if>\n'` y verificar que `<sc-if` y `</sc-if>` queden en igual cantidad.
 - **Arreglo de Estudio libre:** deshacer una "Sesión libre" ahora resta del día al que se sumó (`undo.dia`), no de hoy, cuando la sesión empezó otro día.
+
+## Cambios del 16/12/2026
+
+- **Por año en Foco › Estudio:** tarjeta con chips por año (los que tienen foco, más el actual), total del año, comparación con el anterior, barras por mes y horas por materia. El total sale de `fusion.done[día].focoMin` (se guarda para siempre); por materia sale de `plan-estudio.log`, que existe solo desde que se usa el planificador (la tarjeta avisa desde qué fecha). Estado `anioSel`.
+- **Se quitó la carpeta `finanzas/`:** Mis Finanzas ahora tiene su propio repo.
