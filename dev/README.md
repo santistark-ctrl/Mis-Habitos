@@ -98,3 +98,4 @@ No cambiar nada que no se pidió: el dueño quiere que la app no se rompa ni cam
 
 - **Por año en Foco › Estudio:** tarjeta con chips por año (los que tienen foco, más el actual), total del año, comparación con el anterior, barras por mes y horas por materia. El total sale de `fusion.done[día].focoMin` (se guarda para siempre); por materia sale de `plan-estudio.log`, que existe solo desde que se usa el planificador (la tarjeta avisa desde qué fecha). Estado `anioSel`.
 - **Se quitó la carpeta `finanzas/`:** Mis Finanzas ahora tiene su propio repo.
+- **Diario completo en Progreso:** muestra todas las entradas (ánimo y/o nota), agrupadas por mes, de a 14 con "Ver más" (+30), filtro por ánimo (Todos / 😞…😄) y cantidad total. Antes mostraba solo las últimas 14. Estado `diarioN`, `diarioAnimo`.
